@@ -1,9 +1,9 @@
 package com.example.memoryblock.controller;
 
+import com.example.memoryblock.model.FlipResult;
 import com.example.memoryblock.model.GameStorage;
+import com.example.memoryblock.model.Level;
 import com.example.memoryblock.model.MemoryBlockModel;
-import com.example.memoryblock.model.MemoryBlockModel.FlipResult;
-import com.example.memoryblock.model.MemoryBlockModel.Level;
 import javafx.animation.PauseTransition;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
