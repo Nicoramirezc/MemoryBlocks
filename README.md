@@ -30,11 +30,11 @@ No hace falta instalarlos.
 ## 3. Importar el proyecto en IntelliJ
 
 1. En la pantalla de bienvenida, haz clic en "Get from VCS", o usa `File → New → Project from Version Control...`.
-2. Pega la URL del repositorio: `https://github.com/AngelaZuniga1/MemoryBlock.git`
+2. Pega la URL del repositorio: `https://github.com/Nicoramirezc/MemoryBlocks.git`
 3. Elige una carpeta de destino y haz clic en "Clone".
 4. IntelliJ abre el proyecto como Maven. Espera a que termine de importar las dependencias.
 
-Por consola o en VS Code también puedes clonarlo con `git clone https://github.com/AngelaZuniga1/MemoryBlock.git` o descargar el ZIP desde GitHub.
+Por consola o en VS Code también puedes clonarlo con `git clone https://github.com/Nicoramirezc/MemoryBlocks.git` o descargar el ZIP desde GitHub.
 
 ## 4. Configurar el JDK 17
 
