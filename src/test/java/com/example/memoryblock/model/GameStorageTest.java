@@ -26,7 +26,7 @@ class GameStorageTest {
     @Test
     @DisplayName("Guardar y recuperar conserva nivel, símbolos, parejas e intentos")
     void guardaYRecuperaPartida() throws IOException {
-        MemoryBlockModel original = new MemoryBlockModel(MemoryBlockModel.Level.AVANZADO);
+        MemoryBlockModel original = new MemoryBlockModel(Level.AVANZADO);
         int[] pair = findPair(original);
         original.flip(pair[0]);
         original.flip(pair[1]);
@@ -48,10 +48,10 @@ class GameStorageTest {
 
         for (List<Integer> positions : positionsBySymbol(loaded).values()) {
             if (!loaded.isMatched(positions.get(0))) {
-                assertEquals(MemoryBlockModel.FlipResult.FIRST_SELECTED, loaded.flip(positions.get(0)));
-                MemoryBlockModel.FlipResult result = loaded.flip(positions.get(1));
-                assertTrue(result == MemoryBlockModel.FlipResult.MATCH
-                        || result == MemoryBlockModel.FlipResult.COMPLETED);
+                assertEquals(FlipResult.FIRST_SELECTED, loaded.flip(positions.get(0)));
+                FlipResult result = loaded.flip(positions.get(1));
+                assertTrue(result == FlipResult.MATCH
+                        || result == FlipResult.COMPLETED);
             }
         }
 
